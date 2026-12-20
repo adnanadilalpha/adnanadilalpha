@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="52" viewBox="0 0 140 52" role="img" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans', sans-serif">
+<title>Upwork</title>
+<desc>Upwork</desc>
+<defs>
+<style type="text/css">
+
+text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans', sans-serif; }
+.mono { font-family: ui-monospace, 'Cascadia Mono', 'Noto Sans Mono', Menlo, Consolas, monospace; }
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; }
+}
+
+
+</style>
+
+</defs>
+
+    <rect x="0" y="4" width="140" height="46" rx="12" fill="#07080C"/>
+    <rect x="0" y="0" width="140" height="46" rx="12" fill="#222733" stroke="#6A738A" stroke-width="1.6"/>
+    <clipPath id="gloss"><rect width="140" height="46" rx="12"/></clipPath>
+    <g clip-path="url(#gloss)">
+      <ellipse cx="70" cy="0" rx="77" ry="18" fill="#FFFFFF" opacity="0.06"/>
+    </g>
+    <g fill="#F4F7FB">
+      <rect x="18" y="14" width="18" height="18" rx="5" fill="#00B06F"/>
+           <text x="27" y="23.5" text-anchor="middle" dominant-baseline="central" fill="#06281A" font-size="11" font-weight="700">Up</text>
+      <text x="82.0" y="23" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700" letter-spacing=".4">Upwork</text>
+    </g>
+    
+</svg>

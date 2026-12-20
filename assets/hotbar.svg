@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="156" viewBox="0 0 1040 156" role="img" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans', sans-serif">
+<title>Equipped loadout</title>
+<desc>Figma, Next.js, TypeScript, React, Flutter, Tailwind, Framer, WordPress</desc>
+<defs>
+<style type="text/css">
+
+text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans', sans-serif; }
+.mono { font-family: ui-monospace, 'Cascadia Mono', 'Noto Sans Mono', Menlo, Consolas, monospace; }
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; }
+}
+
+@keyframes equip {
+  0.00% { transform: translate(37.0px, 36px); }
+  9.00% { transform: translate(37.0px, 36px); }
+  12.50% { transform: translate(159.0px, 36px); }
+  21.50% { transform: translate(159.0px, 36px); }
+  25.00% { transform: translate(281.0px, 36px); }
+  34.00% { transform: translate(281.0px, 36px); }
+  37.50% { transform: translate(403.0px, 36px); }
+  46.50% { transform: translate(403.0px, 36px); }
+  50.00% { transform: translate(525.0px, 36px); }
+  59.00% { transform: translate(525.0px, 36px); }
+  62.50% { transform: translate(647.0px, 36px); }
+  71.50% { transform: translate(647.0px, 36px); }
+  75.00% { transform: translate(769.0px, 36px); }
+  84.00% { transform: translate(769.0px, 36px); }
+  87.50% { transform: translate(891.0px, 36px); }
+  96.50% { transform: translate(891.0px, 36px); }
+  100% { transform: translate(37.0px, 36px); }
+}
+.selector { animation: equip 22s ease-in-out infinite; }
+
+</style>
+
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="frame"><rect x="2" y="2" width="1036" height="152" rx="22"/></clipPath>
+    
+</defs>
+
+    <g clip-path="url(#frame)">
+      <rect width="1040" height="156" fill="#12141C"/>
+      <rect width="1040" height="5" fill="#00B06F"/>
+      
+        <rect x="37.0" y="36" width="112" height="104" rx="12" fill="#1B1F2A" stroke="#3A4256" stroke-width="1.4"/>
+        <text x="47.0" y="52" class="mono" fill="#8B93A7" font-size="12" font-weight="700">1</text>
+        <g transform="translate(93.0,82)">
+      <path d="M-2,12 L-7,3 L0,-14 L7,3 L2,12 Z" fill="#C9A2FF"/>
+      <rect x="-2.2" y="10" width="4.4" height="6" rx="1" fill="#8B5CF6"/>
+      <polygon points="-3.2,12 3.2,12 0,18" fill="#F7F8FC"/>
+    </g>
+        <text x="93.0" y="126" text-anchor="middle" fill="#F4F7FB" font-size="13" font-weight="700">Figma</text>
+        
+        <rect x="159.0" y="36" width="112" height="104" rx="12" fill="#1B1F2A" stroke="#3A4256" stroke-width="1.4"/>
+        <text x="169.0" y="52" class="mono" fill="#8B93A7" font-size="12" font-weight="700">2</text>
+        <g transform="translate(215.0,82)">
+      <rect x="-15" y="-15" width="30" height="30" rx="8" fill="#0E1016" stroke="#F4F7FB" stroke-width="1.4"/>
+      <path d="M-7,-9 V9 M-7,-9 L7,9 M7,-9 V9" stroke="#F7F8FC" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+        <text x="215.0" y="126" text-anchor="middle" fill="#F4F7FB" font-size="13" font-weight="700">Next.js</text>
+        
+        <rect x="281.0" y="36" width="112" height="104" rx="12" fill="#1B1F2A" stroke="#3A4256" stroke-width="1.4"/>
+        <text x="291.0" y="52" class="mono" fill="#8B93A7" font-size="12" font-weight="700">3</text>
+        <g transform="translate(337.0,82)">
+      <rect x="-15" y="-15" width="30" height="30" rx="7" fill="#3178C6"/>
+      <text y="1" text-anchor="middle" dominant-baseline="central" fill="#fff" font-size="13" font-weight="700">TS</text>
+    </g>
+        <text x="337.0" y="126" text-anchor="middle" fill="#F4F7FB" font-size="13" font-weight="700">TypeScript</text>
+        
+        <rect x="403.0" y="36" width="112" height="104" rx="12" fill="#1B1F2A" stroke="#3A4256" stroke-width="1.4"/>
+        <text x="413.0" y="52" class="mono" fill="#8B93A7" font-size="12" font-weight="700">4</text>
+        <g transform="translate(459.0,82)" fill="none" stroke="#61DAFB" stroke-width="1.5">
+      <ellipse rx="15" ry="5.5"/>
+      <ellipse rx="15" ry="5.5" transform="rotate(60)"/>
+      <ellipse rx="15" ry="5.5" transform="rotate(120)"/>
+      <circle r="2.6" fill="#61DAFB" stroke="none"/>
+    </g>
+        <text x="459.0" y="126" text-anchor="middle" fill="#F4F7FB" font-size="13" font-weight="700">React</text>
+        
+        <rect x="525.0" y="36" width="112" height="104" rx="12" fill="#1B1F2A" stroke="#3A4256" stroke-width="1.4"/>
+        <text x="535.0" y="52" class="mono" fill="#8B93A7" font-size="12" font-weight="700">5</text>
+        <g transform="translate(581.0,82)">
+      <path d="M-12,2 L0,-12 L12,2 L4,2 L0,-2 L-4,2 Z" fill="#54C5F8"/>
+      <path d="M-8,6 L0,-2 L8,6 L4,10 L0,6 L-4,10 Z" fill="#045D98"/>
+    </g>
+        <text x="581.0" y="126" text-anchor="middle" fill="#F4F7FB" font-size="13" font-weight="700">Flutter</text>
+        
+        <rect x="647.0" y="36" width="112" height="104" rx="12" fill="#1B1F2A" stroke="#3A4256" stroke-width="1.4"/>
+        <text x="657.0" y="52" class="mono" fill="#8B93A7" font-size="12" font-weight="700">6</text>
+        <g transform="translate(703.0,82)" fill="none" stroke="#38BDF8" stroke-width="2.4" stroke-linecap="round">
+      <path d="M-14,-6 Q-7,-14 0,-6 T14,-6"/>
+      <path d="M-10,2 Q-4,-4 2,2 T12,2"/>
+      <path d="M-6,9 Q-2,5 2,9 T8,9"/>
+    </g>
+        <text x="703.0" y="126" text-anchor="middle" fill="#F4F7FB" font-size="13" font-weight="700">Tailwind</text>
+        
+        <rect x="769.0" y="36" width="112" height="104" rx="12" fill="#1B1F2A" stroke="#3A4256" stroke-width="1.4"/>
+        <text x="779.0" y="52" class="mono" fill="#8B93A7" font-size="12" font-weight="700">7</text>
+        <g transform="translate(825.0,82)">
+      <rect x="-14" y="-14" width="28" height="28" rx="7" fill="#0055FF"/>
+      <text y="1" text-anchor="middle" dominant-baseline="central" fill="#fff" font-size="13" font-weight="700">Fr</text>
+    </g>
+        <text x="825.0" y="126" text-anchor="middle" fill="#F4F7FB" font-size="13" font-weight="700">Framer</text>
+        
+        <rect x="891.0" y="36" width="112" height="104" rx="12" fill="#1B1F2A" stroke="#3A4256" stroke-width="1.4"/>
+        <text x="901.0" y="52" class="mono" fill="#8B93A7" font-size="12" font-weight="700">8</text>
+        <g transform="translate(947.0,82)">
+      <circle r="14" fill="none" stroke="#3AA0C8" stroke-width="2"/>
+      <text y="1" text-anchor="middle" dominant-baseline="central" fill="#7EC8E0" font-size="14" font-weight="700">W</text>
+    </g>
+        <text x="947.0" y="126" text-anchor="middle" fill="#F4F7FB" font-size="13" font-weight="700">WordPress</text>
+        
+      <g class="selector" transform="translate(37.0,36)" filter="url(#glow)">
+        <rect width="112" height="104" rx="12" fill="#00B06F" fill-opacity=".16" stroke="#3DDC97" stroke-width="2.5"/>
+      </g>
+    </g>
+    <rect x="2" y="2" width="1036" height="152" rx="22" fill="none" stroke="#9AA3B8" stroke-width="3"/>
+    
+</svg>
