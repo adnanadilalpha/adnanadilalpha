@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="250" viewBox="0 0 360 250" role="img" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans', sans-serif">
+<title>Enterprise</title>
+<desc>Enterprise studio pass, Custom, ONGOING</desc>
+<defs>
+<style type="text/css">
+
+text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans', sans-serif; }
+.mono { font-family: ui-monospace, 'Cascadia Mono', 'Noto Sans Mono', Menlo, Consolas, monospace; }
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; }
+}
+
+
+</style>
+
+    <linearGradient id="cap" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8EBEFF"/>
+      <stop offset="1" stop-color="#F7F8FC" stop-opacity=".2"/>
+    </linearGradient>
+    <clipPath id="frame"><rect x="2" y="2" width="356" height="246" rx="18"/></clipPath>
+    
+</defs>
+
+    <g clip-path="url(#frame)">
+      <rect width="360" height="250" fill="#12141C"/>
+      <rect width="360" height="6" fill="url(#cap)"/>
+      <rect x="16" y="22" width="328" height="96" rx="14" fill="#1A1E28"/>
+      
+    <g transform="translate(180.0,70)">
+      <path d="M-46,-28 H46 a8,8 0 0 1 8,8 V-8 a8,8 0 0 0 0,16 V20 a8,8 0 0 1 -8,8 H-46 a8,8 0 0 1 -8,-8 V8 a8,8 0 0 0 0,-16 V-20 a8,8 0 0 1 8,-8 Z" fill="#171B26" stroke="#8EBEFF" stroke-width="2"/>
+      <circle r="10" fill="none" stroke="#8EBEFF" stroke-width="2"/>
+      <path d="M-4,1.5 l3,3 6,-7" fill="none" stroke="#8EBEFF" stroke-width="2" stroke-linecap="round"/>
+    </g>
+      
+      <text x="22" y="150" fill="#8EBEFF" font-size="12" font-weight="700" letter-spacing="1.6">GAME PASS</text>
+      <text x="22" y="178" fill="#F7F8FC" font-size="26" font-weight="700">Enterprise</text>
+      <text x="22" y="210" fill="#F7F8FC" font-size="22" font-weight="700">Custom</text>
+      <rect x="150" y="192" width="86" height="24" rx="12" fill="#171B26" stroke="#3A4256"/>
+      <text x="162" y="204" dominant-baseline="central" fill="#D5DCEC" font-size="12" font-weight="700">ONGOING</text>
+      <text x="22" y="234" fill="#A8B0C2" font-size="13">Embedded product partner</text>
+    </g>
+    <rect x="2" y="2" width="356" height="246" rx="18" fill="none" stroke="#9AA3B8" stroke-width="3"/>
+    
+</svg>
